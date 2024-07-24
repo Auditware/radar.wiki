@@ -37,7 +37,7 @@ cpi_groups = nodes.find_chained_calls("solana_program", "program", "invoke").exi
 
 We have setup ease-of-use functions, and there are operations that can be done on each.
 
-This functionality lives in a single file in the repo [dsl_ast_iterator.py](https://github.com/Auditware/radar/api/utils/dsl/dsl_ast_iterator.py), and to deep dive and understand the different methods available that's the place to be.
+This functionality lives in a single file in the repo [dsl_ast_iterator.py](https://github.com/Auditware/radar/blob/main/api/utils/dsl/dsl_ast_iterator.py), and to deep dive and understand the different methods available that's the place to be.
 
 In a high level, there are three important classes: `ASTNode`, `ASTNodeList` and `ASTNodeListGroup`, all give us an abstraction to iterate over the rust JSON AST radar generates.
 
