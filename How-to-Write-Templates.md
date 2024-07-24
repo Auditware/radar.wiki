@@ -58,4 +58,4 @@ for cpi_group in cpi_groups:
 
 In that example we printed the first CPI's parent from each node list group, using the `.to_result()` to ensure it's picked up as a vulnerability item.
 
-For an easy learning curve, we've setup [demo.ipynb](https://github.com/Auditware/radar/demo.ipynb) in which you can start playing with a simulated rule and see results, no docker setup needed!
+For an easy learning curve, we've setup [demo.ipynb](https://github.com/Auditware/radar/blob/main/demo.ipynb) in which you can start playing with a simulated rule and see results, no docker setup needed!

@@ -49,4 +49,4 @@ By default, only templates within the [`api/builtin_templates/`] folder will run
 radar -p sealevel-attacks -t my_yaml_templates_folder
 ```
 
-To create custom logical rules of your own, see [How to write templates](https://github.com/Auditware/radar/wiki/How-to-Write-Templates.md).
+To create custom logical rules of your own, see [How to write templates](https://github.com/Auditware/radar/wiki/How-to-Write-Templates).
