@@ -1,5 +1,15 @@
 # radar Templates
 
+## Table of Contents
+
+- [Template example](#template-example)
+- [Understanding Rules](#understanding-rules)
+  - [Accessing AST Data](#accessing-ast-data)
+  - [Pythonic abstractions](#pythonic-abstractions)
+  - [AST Iterator classes](#ast-iterator-classes)
+  - [Indicating results / vulnerable code segments](#indicating-results--vulnerable-code-segments)
+- [Write your first rule](#write-your-first-rule)
+
 ## Template example
 
 ```yaml
@@ -25,6 +35,8 @@ A template consists of descriptive fields, and a logical rule.
 The descriptive fields represent the information associated with the vulnerability and the template itself.
 
 The rule is python based statements through which we iterate on the AST (Abstract Syntax Tree) of the contract and extract insightful information.
+
+<br />
 
 ## Understanding Rules
 
@@ -94,6 +106,8 @@ for cpi_group in cpi_groups:
 
 In that example we printed the first CPI's parent from each node list group, using the `.to_result()` to ensure it's picked up as a vulnerability item.
 
-### Write your first rule
+<br />
+
+## Write your first rule
 
 For an easy learning curve, we've setup [demo.ipynb](https://github.com/auditware/radar/blob/main/demo.ipynb) in which you can start playing with a simulated rule and see results, no docker setup needed!

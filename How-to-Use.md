@@ -24,14 +24,18 @@ The first scan will take a while, as radar collects and builds the necessary doc
 ```
 radar -h
 
-Usage: radar [-p <path> [-s <source_directory_or_file>] [-t <templates_directory>]] [-d]
+Usage: ./radar [-p <path> [-s <source_directory_or_file>] [-t <templates_directory>]] [-i <severities_to_ignore>] [-o <output_directory>] [-a] [-d] [--dev] [-ss] [--no-update] [-h]
 Options:
-  -p, --path       Path to the contract on the host
-  -s, --source     Specific source within the contract path (optional) (default - project root)
-  -t, --templates  Path to the templates directory (optional) (default - builtin_templates folder)
-  -a, --ast        Copy generated AST alongside the report
-  -d, --down       Shut down radar containers
-  -h, --help       Help message
+  -p, --path            Path to the target contract on the local filesystem                                           (required)
+  -s, --source          Specific source/scope within the contract path                                                (optional) (default - project root)
+  -t, --templates       Path to the templates directory                                                               (optional) (default - builtin_templates folder)
+  -i, --ignore          Comma-separated severities to ignore in the scan (e.g. low,medium)                            (optional)
+  -o, --output          Results output file path (output type controlled by extension e.g. .json/.md/.sarif)          (optional) (default - current directory)
+  -a, --ast             Additionally output the scanned contract's parsed AST                                         (optional)
+  -d, --dev             Use development docker-compose file for local builds and enable debug output                  (optional)
+  -ss, --store-sarif    Store and accumulate SARIF results from previous runs                                         (optional) (default - clean slate)
+  -nu, --no-update      Skip automatic update check for Docker images                                                 (optional)
+  -h, --help            Show this help message                                                                        (optional)
 ```
 
 The simplest way to start a scan is by running `radar -p <path-to-your-contract-root-folder>`.
