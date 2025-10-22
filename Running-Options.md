@@ -44,7 +44,7 @@ On your github repo that you want scanned, create `.github/workflows/radar.yml` 
 Results will appear on github code scanning.
 
 ```yaml
-name: Radar Static Analysis
+name: radar Static Analysis
 on: [push]
 jobs:
   analyze:
@@ -82,7 +82,7 @@ repos:
 - repo: local
   hooks:
     - id: run-radar
-      name: Run Radar Static Analysis
+      name: Run radar Static Analysis
       entry: radar -p . --ignore low
       language: system
       stages: [commit]
