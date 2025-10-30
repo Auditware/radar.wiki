@@ -27,11 +27,13 @@ See [How to write templates](https://github.com/auditware/radar/wiki/How-to-Writ
   - [find_mutables()](#find_mutables)
   - [find_account_typed_nodes()](#find_account_typed_nodes)
   - [find_member_accesses()](#find_member_accesses)
+  - [to_raw_ast_debug()](#to_raw_ast_debug)
 - [ASTNodeList, ASTNodeListGroup](#astnodelist-astnodelistgroup)
   - [first()](#first)
   - [to_result()](#to_result-1)
   - [exit_on_none()](#exit_on_none)
   - [exit_on_value()](#exit_on_value)
+  - [to_raw_ast_debug()](#to_raw_ast_debug-1)
 
 ## ASTNode Methods
 
@@ -168,6 +170,14 @@ find_member_accesses(self, ident: str) -> ASTNodeList
 
 Finds nodes that represent member accesses matching the specified identifier within the AST and returns them as an ASTNodeList.
 
+<br />
+
+```python
+to_raw_ast_debug(self)
+```
+
+Prints the raw AST representation of the current node (scoped to this specific node only, not the entire AST tree) in JSON format for debugging purposes and returns the node itself. This method outputs detailed AST structure including identifiers, parent relationships, and all node data to help with template development and debugging.
+
 ## ASTNodeList, ASTNodeListGroup
 
 ```python
@@ -197,3 +207,11 @@ exit_on_value(self)
 ```
 
 Raises a StopIteration exception if the list contains any nodes. Allows wrapping a for loop iteration within try/except, and continue to the next iteration when the return value of the previous function has results.
+
+<br />
+
+```python
+to_raw_ast_debug(self)
+```
+
+Prints the raw AST representation of all nodes in the list/group (scoped to only these specific nodes, not the entire AST tree) in JSON format for debugging purposes and returns the list/group itself. For ASTNodeList, it outputs each node's data. For ASTNodeListGroup, it outputs grouped node data. This method is useful for template development and debugging to understand the specific AST structure of the current scope.
